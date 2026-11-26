@@ -7,6 +7,7 @@ For every joined AP the report contains:
 
 - AP name, base radio MAC, IP and model
 - Accelerometer tilt angle (`access-point-oper-data/ap-accelmtr/tilt-angle`, `N/A` if absent)
+  - **Great for validating physical installations!**
 - Site, policy and RF tags, plus the tag source
 - Per radio slot: band, oper state, channel, channel width, transmit power and antenna gain
 
