@@ -1,4 +1,4 @@
-# ap-validate
+# AP Validate
 
 Collects an AP inventory from a single Cisco Catalyst 9800 WLC (IOS-XE 17.12 or later) over
 NETCONF and writes it to one xlsx file.
